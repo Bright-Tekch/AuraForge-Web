@@ -1,0 +1,32 @@
+.commission-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  max-width: 640px;
+}
+
+.commission-form-to {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.commission-form-to strong {
+  color: var(--color-text-accent);
+}
+
+.commission-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.commission-submit {
+  align-self: flex-start;
+  margin-top: var(--space-sm);
+}
+
+@media (max-width: 640px) {
+  .commission-form-row {
+    grid-template-columns: 1fr;
+  }
+}

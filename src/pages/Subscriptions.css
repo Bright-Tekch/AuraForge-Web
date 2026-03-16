@@ -1,0 +1,67 @@
+.subscriptions-page {
+  padding-top: calc(var(--nav-height) + var(--space-2xl));
+  padding-bottom: var(--space-3xl);
+}
+
+.subs-active-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.sub-active-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sub-active-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.sub-active-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-border);
+}
+
+.sub-active-header h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.sub-active-details {
+  display: flex;
+  gap: var(--space-xl);
+  padding: var(--space-md);
+  background: var(--color-bg-glass);
+  border-radius: var(--radius-sm);
+}
+
+.sub-detail-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+  margin-bottom: 2px;
+}
+
+.sub-detail-value {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.sub-active-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.sub-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
